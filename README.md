@@ -14,14 +14,14 @@ x install shadow
 
 ## Code insight
 
-Total: **56,310** lines of code across **509** files in the top 5 languages.
+Total: **56,275** lines of code across **511** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 30,444 | 8,686 | 5,908 | 231 |
-| Xml | 12,484 | 705 | 281 | 111 |
+| C | 30,435 | 8,688 | 5,916 | 232 |
+| Xml | 12,459 | 705 | 284 | 111 |
 | Python | 6,227 | 24 | 1,199 | 38 |
-| CHeader | 2,466 | 867 | 1,357 | 108 |
+| CHeader | 2,463 | 870 | 1,363 | 109 |
 | Sh | 2,156 | 150 | 197 | 21 |
 
 ## Source
@@ -41,18 +41,18 @@ Total: **56,310** lines of code across **509** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 1070 · **Open PRs**: 81 · **Closed issues**: 411 · **Open issues**: 98 · **Commits**: 4864
+- **Releases**: 60 · **Merged PRs**: 1072 · **Open PRs**: 80 · **Closed issues**: 411 · **Open issues**: 98 · **Commits**: 4867
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 11 | 12 | 0 | 2 | 19 |
-| last60d | 2026-09-29 | 1 | 22 | 15 | 2 | 2 | 51 |
-| 90d | 2026-08-30 | 2 | 41 | 22 | 6 | 7 | 132 |
-| last180d | 2026-06-01 | 8 | 96 | 31 | 22 | 15 | 261 |
-| 360d | 2025-12-03 | 14 | 229 | 59 | 58 | 31 | 539 |
-| last720d | 2024-12-08 | 22 | 376 | 75 | 99 | 44 | 1133 |
+| 30d | 2026-10-30 | 1 | 12 | 9 | 0 | 1 | 9 |
+| last60d | 2026-09-30 | 1 | 22 | 15 | 2 | 2 | 40 |
+| 90d | 2026-08-31 | 2 | 42 | 22 | 6 | 7 | 132 |
+| last180d | 2026-06-02 | 8 | 97 | 31 | 22 | 15 | 253 |
+| 360d | 2025-12-04 | 14 | 230 | 56 | 58 | 31 | 532 |
+| last720d | 2024-12-09 | 22 | 377 | 74 | 99 | 44 | 1136 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for shadow lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:31:40Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:46:53Z._

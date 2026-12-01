@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 7554799,
       "digest": "sha256:041728ec7eaf1c4d45b5a861ce28f66a42d156a6a04ae725336bf4c997b74885",
-      "download_count": 49,
+      "download_count": 134,
       "created_at": "2026-11-22T21:17:12Z",
       "updated_at": "2026-11-22T21:17:14Z",
       "browser_download_url": "https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:c16083d0e61bec4242bdfeac75465ad63fc3ad9aea9da7703e1f27bf30e0ce59",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-22T21:17:14Z",
       "updated_at": "2026-11-22T21:17:14Z",
       "browser_download_url": "https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4.tar.gz.asc"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2315244,
       "digest": "sha256:639d03cd7821b4086deba50485a1b8041acbb0d1d3c33c20ebd4708e0eeb9bc7",
-      "download_count": 748,
+      "download_count": 835,
       "created_at": "2026-11-22T21:17:14Z",
       "updated_at": "2026-11-22T21:17:15Z",
       "browser_download_url": "https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4.tar.xz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:0972fcfd01aa7a9042900d9247eeaf3a10c8e9ac3aa36d91b499017cfb8e5a82",
-      "download_count": 205,
+      "download_count": 223,
       "created_at": "2026-11-22T21:17:15Z",
       "updated_at": "2026-11-22T21:17:16Z",
       "browser_download_url": "https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4.tar.xz.asc"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1740100,
       "digest": "sha256:2f3dfce957dd2bdb9a6b62085b40b9415c562a21a97a2e5fb0c0c982346fbc71",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-11-22T21:17:21Z",
       "updated_at": "2026-11-22T21:17:22Z",
       "browser_download_url": "https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4_src.tar.xz"

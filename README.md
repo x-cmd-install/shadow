@@ -14,11 +14,11 @@ x install shadow
 
 ## Code insight
 
-Total: **56,320** lines of code across **512** files in the top 5 languages.
+Total: **56,321** lines of code across **512** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 30,440 | 8,688 | 5,914 | 232 |
+| C | 30,441 | 8,688 | 5,911 | 232 |
 | Xml | 12,459 | 705 | 284 | 111 |
 | Python | 6,261 | 24 | 1,212 | 39 |
 | CHeader | 2,451 | 870 | 1,362 | 109 |
@@ -32,27 +32,27 @@ Total: **56,320** lines of code across **512** files in the top 5 languages.
 ## Release
 
 - **Latest**: `4.21.0-rc1` (2026-11-22)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-05
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 415 · **Forks**: 299 · **Open issues**: 510 · **Contributors**: 208
+- **Stars**: 415 · **Forks**: 300 · **Open issues**: 512 · **Contributors**: 208
 
 ## Totals (cumulative)
 
-- **Releases**: 61 · **Merged PRs**: 1081 · **Open PRs**: 79 · **Closed issues**: 413 · **Open issues**: 97 · **Commits**: 4891
+- **Releases**: 61 · **Merged PRs**: 1083 · **Open PRs**: 80 · **Closed issues**: 413 · **Open issues**: 99 · **Commits**: 4893
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 10 | 11 | 1 | 1 | 23 |
-| last60d | 2026-10-06 | 2 | 26 | 16 | 4 | 1 | 55 |
-| 90d | 2026-09-06 | 3 | 48 | 23 | 8 | 5 | 150 |
-| last180d | 2026-06-08 | 9 | 99 | 32 | 22 | 14 | 271 |
-| 360d | 2025-12-10 | 14 | 228 | 52 | 59 | 29 | 552 |
-| last720d | 2024-12-15 | 23 | 382 | 73 | 101 | 43 | 1154 |
+| 30d | 2026-11-06 | 2 | 11 | 12 | 1 | 3 | 0 |
+| last60d | 2026-10-07 | 2 | 28 | 17 | 4 | 3 | 0 |
+| 90d | 2026-09-07 | 3 | 48 | 24 | 8 | 7 | 0 |
+| last180d | 2026-06-09 | 9 | 101 | 33 | 22 | 16 | 0 |
+| 360d | 2025-12-11 | 14 | 230 | 53 | 59 | 30 | 0 |
+| last720d | 2024-12-16 | 23 | 383 | 74 | 101 | 45 | 1156 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for shadow lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:26:54Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:56:50Z._

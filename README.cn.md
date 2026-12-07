@@ -32,7 +32,7 @@ x install shadow
 ## 发布
 
 - **最新版本**: `4.21.0-rc1` (2026-11-22)
-- **最近提交**: 2026-12-05
+- **最近提交**: 2026-12-07
 - **Release 含资产**: 8 个
 
 ## 流行度
@@ -41,18 +41,18 @@ x install shadow
 
 ## 累计统计
 
-- **发布数**: 61 · **已合并 PR**: 1083 · **开放 PR**: 80 · **已关闭 issue**: 413 · **开放 issue**: 99 · **提交数**: 4893
+- **发布数**: 61 · **已合并 PR**: 1084 · **开放 PR**: 79 · **已关闭 issue**: 414 · **开放 issue**: 98 · **提交数**: 4894
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 11 | 12 | 1 | 3 | 0 |
-| last60d | 2026-10-07 | 2 | 28 | 17 | 4 | 3 | 0 |
-| 90d | 2026-09-07 | 3 | 48 | 24 | 8 | 7 | 0 |
-| last180d | 2026-06-09 | 9 | 101 | 33 | 22 | 16 | 0 |
-| 360d | 2025-12-11 | 14 | 230 | 53 | 59 | 30 | 0 |
-| last720d | 2024-12-16 | 23 | 383 | 74 | 101 | 45 | 1156 |
+| 30d | 2026-11-07 | 2 | 12 | 11 | 2 | 2 | 20 |
+| last60d | 2026-10-08 | 2 | 29 | 16 | 5 | 2 | 57 |
+| 90d | 2026-09-08 | 3 | 48 | 23 | 8 | 6 | 144 |
+| last180d | 2026-06-10 | 9 | 102 | 32 | 23 | 15 | 273 |
+| 360d | 2025-12-12 | 14 | 230 | 50 | 59 | 29 | 528 |
+| last720d | 2024-12-17 | 23 | 384 | 73 | 102 | 44 | 1157 |
 
 ## Release 资产
 
@@ -67,6 +67,23 @@ x install shadow
 | [shadow-4.20.4_src.tar.gz](https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4_src.tar.gz) | 3.8 MiB | `native/unknown` |
 | [shadow-4.20.4_src.tar.xz](https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4_src.tar.xz) | 1.7 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/shadow) 上共有 **304** 个发行版报告此项目。**54** 个 ✅ 已是最新上游版本，**239** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `4.20.4` | ✅ latest |
+| Debian 14 | `4.20.4` | ✅ latest |
+| Debian 13 | `4.17.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.17.4` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.13` | ⚠️ outdated |
+| Arch | `4.20.4.arch1` | ⚠️ outdated |
+| Nix unstable | `4.20.3` | ⚠️ outdated |
+| Void | `4.8.1` | ⚠️ outdated |
+| Alpine edge | `4.20.4` | ✅ latest |
+| openSUSE Tumbleweed | `4.20.4` | ✅ latest |
+
 ## 改进这些数据
 
 shadow 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `shadow` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -76,4 +93,4 @@ shadow 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:56:51Z._
+_数据快照: `data/card/261207.yml` · 2026-12-07T09:24:58Z._

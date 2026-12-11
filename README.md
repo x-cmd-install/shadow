@@ -32,27 +32,27 @@ Total: **56,408** lines of code across **516** files in the top 5 languages.
 ## Release
 
 - **Latest**: `4.21.0-rc1` (2026-11-22)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 415 · **Forks**: 302 · **Open issues**: 513 · **Contributors**: 209
+- **Stars**: 415 · **Forks**: 302 · **Open issues**: 515 · **Contributors**: 209
 
 ## Totals (cumulative)
 
-- **Releases**: 61 · **Merged PRs**: 1090 · **Open PRs**: 80 · **Closed issues**: 414 · **Open issues**: 99 · **Commits**: 4929
+- **Releases**: 61 · **Merged PRs**: 1091 · **Open PRs**: 80 · **Closed issues**: 415 · **Open issues**: 100 · **Commits**: 4930
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 16 | 13 | 2 | 3 | 53 |
-| last60d | 2026-10-11 | 2 | 32 | 18 | 4 | 3 | 90 |
-| 90d | 2026-09-11 | 3 | 51 | 24 | 8 | 6 | 177 |
-| last180d | 2026-06-13 | 9 | 106 | 33 | 21 | 16 | 306 |
-| 360d | 2025-12-15 | 14 | 226 | 49 | 58 | 30 | 561 |
-| last720d | 2024-12-20 | 23 | 390 | 74 | 102 | 45 | 1192 |
+| 30d | 2026-11-11 | 2 | 16 | 12 | 3 | 4 | 54 |
+| last60d | 2026-10-12 | 2 | 33 | 18 | 5 | 4 | 91 |
+| 90d | 2026-09-12 | 3 | 51 | 23 | 9 | 7 | 178 |
+| last180d | 2026-06-14 | 9 | 107 | 33 | 21 | 17 | 307 |
+| 360d | 2025-12-16 | 14 | 226 | 49 | 58 | 31 | 562 |
+| last720d | 2024-12-21 | 23 | 391 | 74 | 103 | 46 | 1193 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for shadow lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:27:27Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:54:20Z._

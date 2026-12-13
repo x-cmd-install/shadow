@@ -37,22 +37,22 @@ Total: **56,408** lines of code across **516** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 415 · **Forks**: 302 · **Open issues**: 515 · **Contributors**: 209
+- **Stars**: 415 · **Forks**: 303 · **Open issues**: 516 · **Contributors**: 209
 
 ## Totals (cumulative)
 
-- **Releases**: 61 · **Merged PRs**: 1091 · **Open PRs**: 80 · **Closed issues**: 415 · **Open issues**: 100 · **Commits**: 4930
+- **Releases**: 61 · **Merged PRs**: 1091 · **Open PRs**: 81 · **Closed issues**: 415 · **Open issues**: 101 · **Commits**: 4930
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 16 | 12 | 3 | 4 | 54 |
-| last60d | 2026-10-13 | 2 | 33 | 18 | 5 | 4 | 91 |
-| 90d | 2026-09-13 | 3 | 51 | 23 | 9 | 7 | 178 |
-| last180d | 2026-06-15 | 9 | 107 | 33 | 21 | 17 | 307 |
-| 360d | 2025-12-17 | 14 | 226 | 49 | 57 | 31 | 562 |
-| last720d | 2024-12-22 | 23 | 391 | 74 | 103 | 45 | 1193 |
+| 30d | 2026-11-13 | 2 | 16 | 13 | 3 | 5 | 52 |
+| last60d | 2026-10-14 | 2 | 33 | 19 | 5 | 5 | 79 |
+| 90d | 2026-09-14 | 3 | 50 | 24 | 9 | 8 | 154 |
+| last180d | 2026-06-16 | 9 | 106 | 34 | 21 | 17 | 299 |
+| 360d | 2025-12-18 | 14 | 226 | 50 | 57 | 32 | 540 |
+| last720d | 2024-12-23 | 23 | 391 | 74 | 103 | 46 | 1193 |
 
 ## Release assets
 
@@ -67,6 +67,23 @@ Total: **56,408** lines of code across **516** files in the top 5 languages.
 | [shadow-4.20.4_src.tar.gz](https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4_src.tar.gz) | 3.8 MiB | `native/unknown` |
 | [shadow-4.20.4_src.tar.xz](https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4_src.tar.xz) | 1.7 MiB | `other` |
 
+## Distribution status
+
+Reported by **306** distros on [repology.org](https://repology.org/project/shadow). **56** are ✅ on the latest upstream release, **239** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `4.20.4` | ✅ latest |
+| Debian 14 | `4.20.4` | ✅ latest |
+| Debian 13 | `4.17.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.17.4` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.13` | ⚠️ outdated |
+| Arch | `4.20.4.arch1` | ⚠️ outdated |
+| Nix unstable | `4.20.3` | ⚠️ outdated |
+| Void | `4.8.1` | ⚠️ outdated |
+| Alpine edge | `4.20.4` | ✅ latest |
+| openSUSE Tumbleweed | `4.20.4` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for shadow lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `shadow` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -76,4 +93,4 @@ Install metadata for shadow lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:18:56Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:48:28Z._

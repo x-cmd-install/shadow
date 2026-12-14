@@ -14,14 +14,14 @@ x install shadow
 
 ## 代码洞察
 
-合计: **56,408** 行代码（覆盖前 5 种语言、共 **516** 个文件）。
+合计: **56,475** 行代码（覆盖前 5 种语言、共 **516** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 30,491 | 8,546 | 6,005 | 234 |
+| C | 30,527 | 8,546 | 6,009 | 234 |
 | Xml | 12,459 | 705 | 284 | 111 |
-| Python | 6,261 | 24 | 1,212 | 39 |
-| CHeader | 2,484 | 876 | 1,385 | 111 |
+| Python | 6,291 | 24 | 1,217 | 39 |
+| CHeader | 2,485 | 876 | 1,385 | 111 |
 | Sh | 2,157 | 150 | 197 | 21 |
 
 ## 源代码
@@ -32,27 +32,27 @@ x install shadow
 ## 发布
 
 - **最新版本**: `4.21.0-rc1` (2026-11-22)
-- **最近提交**: 2026-12-11
+- **最近提交**: 2026-12-14
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 415 · **Fork**: 303 · **开放 issue**: 516 · **贡献者**: 209
+- **Star**: 415 · **Fork**: 304 · **开放 issue**: 516 · **贡献者**: 211
 
 ## 累计统计
 
-- **发布数**: 61 · **已合并 PR**: 1091 · **开放 PR**: 81 · **已关闭 issue**: 415 · **开放 issue**: 101 · **提交数**: 4930
+- **发布数**: 61 · **已合并 PR**: 1093 · **开放 PR**: 80 · **已关闭 issue**: 417 · **开放 issue**: 99 · **提交数**: 4932
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 16 | 13 | 3 | 5 | 52 |
-| last60d | 2026-10-14 | 2 | 33 | 19 | 5 | 5 | 79 |
-| 90d | 2026-09-14 | 3 | 50 | 24 | 9 | 8 | 154 |
-| last180d | 2026-06-16 | 9 | 106 | 34 | 21 | 17 | 299 |
-| 360d | 2025-12-18 | 14 | 226 | 50 | 57 | 32 | 540 |
-| last720d | 2024-12-23 | 23 | 391 | 74 | 103 | 46 | 1193 |
+| 30d | 2026-11-14 | 2 | 18 | 12 | 5 | 3 | 54 |
+| last60d | 2026-10-15 | 2 | 33 | 18 | 7 | 3 | 81 |
+| 90d | 2026-09-15 | 3 | 52 | 23 | 11 | 6 | 156 |
+| last180d | 2026-06-17 | 9 | 107 | 33 | 23 | 15 | 301 |
+| 360d | 2025-12-19 | 14 | 221 | 49 | 59 | 30 | 542 |
+| last720d | 2024-12-24 | 23 | 393 | 73 | 105 | 44 | 1195 |
 
 ## Release 资产
 
@@ -67,23 +67,6 @@ x install shadow
 | [shadow-4.20.4_src.tar.gz](https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4_src.tar.gz) | 3.8 MiB | `native/unknown` |
 | [shadow-4.20.4_src.tar.xz](https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4_src.tar.xz) | 1.7 MiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/shadow) 上共有 **306** 个发行版报告此项目。**56** 个 ✅ 已是最新上游版本，**239** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `4.20.4` | ✅ latest |
-| Debian 14 | `4.20.4` | ✅ latest |
-| Debian 13 | `4.17.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.17.4` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.13` | ⚠️ outdated |
-| Arch | `4.20.4.arch1` | ⚠️ outdated |
-| Nix unstable | `4.20.3` | ⚠️ outdated |
-| Void | `4.8.1` | ⚠️ outdated |
-| Alpine edge | `4.20.4` | ✅ latest |
-| openSUSE Tumbleweed | `4.20.4` | ✅ latest |
-
 ## 改进这些数据
 
 shadow 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `shadow` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -93,4 +76,4 @@ shadow 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T14:48:29Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T15:24:51Z._

@@ -31,7 +31,7 @@ Total: **56,475** lines of code across **516** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `4.21.0-rc1` (2026-11-22)
+- **Latest**: `4.13.1` (2026-12-15)
 - **Last commit**: 2026-12-14
 - **Assets in release**: 8
 
@@ -41,31 +41,31 @@ Total: **56,475** lines of code across **516** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 61 · **Merged PRs**: 1093 · **Open PRs**: 80 · **Closed issues**: 417 · **Open issues**: 99 · **Commits**: 4932
+- **Releases**: 69 · **Merged PRs**: 1093 · **Open PRs**: 82 · **Closed issues**: 417 · **Open issues**: 99 · **Commits**: 4932
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 18 | 12 | 5 | 3 | 54 |
-| last60d | 2026-10-15 | 2 | 33 | 18 | 7 | 3 | 81 |
-| 90d | 2026-09-15 | 3 | 52 | 23 | 11 | 6 | 156 |
-| last180d | 2026-06-17 | 9 | 107 | 33 | 23 | 15 | 301 |
-| 360d | 2025-12-19 | 14 | 221 | 49 | 59 | 30 | 542 |
-| last720d | 2024-12-24 | 23 | 393 | 73 | 105 | 44 | 1195 |
+| 30d | 2026-11-15 | 10 | 18 | 14 | 5 | 3 | 54 |
+| last60d | 2026-10-16 | 10 | 32 | 20 | 6 | 3 | 81 |
+| 90d | 2026-09-16 | 11 | 52 | 25 | 11 | 5 | 156 |
+| last180d | 2026-06-18 | 16 | 107 | 35 | 23 | 15 | 301 |
+| 360d | 2025-12-20 | 22 | 220 | 51 | 59 | 30 | 542 |
+| last720d | 2024-12-25 | 31 | 392 | 75 | 105 | 44 | 1195 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [shadow-4.20.4.tar.gz](https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4.tar.gz) | 7.2 MiB | `native/unknown` |
-| [shadow-4.20.4.tar.gz.asc](https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4.tar.gz.asc) | 833 B | `other` |
-| [shadow-4.20.4.tar.xz](https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4.tar.xz) | 2.2 MiB | `other` |
-| [shadow-4.20.4.tar.xz.asc](https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4.tar.xz.asc) | 833 B | `other` |
-| [shadow-4.20.4_src.tar](https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4_src.tar) | 32.4 MiB | `other` |
-| [shadow-4.20.4_src.tar.asc](https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4_src.tar.asc) | 833 B | `other` |
-| [shadow-4.20.4_src.tar.gz](https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4_src.tar.gz) | 3.8 MiB | `native/unknown` |
-| [shadow-4.20.4_src.tar.xz](https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4_src.tar.xz) | 1.7 MiB | `other` |
+| [shadow-4.20.5.tar.gz](https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5.tar.gz) | 7.3 MiB | `native/unknown` |
+| [shadow-4.20.5.tar.gz.asc](https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5.tar.gz.asc) | 833 B | `other` |
+| [shadow-4.20.5.tar.xz](https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5.tar.xz) | 2.3 MiB | `other` |
+| [shadow-4.20.5.tar.xz.asc](https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5.tar.xz.asc) | 833 B | `other` |
+| [shadow-4.20.5_src.tar](https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5_src.tar) | 32.4 MiB | `other` |
+| [shadow-4.20.5_src.tar.asc](https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5_src.tar.asc) | 833 B | `other` |
+| [shadow-4.20.5_src.tar.gz](https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5_src.tar.gz) | 3.8 MiB | `native/unknown` |
+| [shadow-4.20.5_src.tar.xz](https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5_src.tar.xz) | 1.7 MiB | `other` |
 
 ## Improve this data
 
@@ -76,4 +76,4 @@ Install metadata for shadow lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:24:50Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:16:43Z._

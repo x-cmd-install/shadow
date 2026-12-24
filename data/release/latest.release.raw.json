@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 7623083,
       "digest": "sha256:c7ce155bebc99f4dafe2bd00b169257b25ce462df6ff35f5bba9859889817278",
-      "download_count": 165,
+      "download_count": 207,
       "created_at": "2026-12-15T12:05:41Z",
       "updated_at": "2026-12-15T12:05:42Z",
       "browser_download_url": "https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2360228,
       "digest": "sha256:31bd734264278d49e6098282274a20f6bc2fe7224ccecd722a4d21cc45dc980b",
-      "download_count": 1022,
+      "download_count": 1143,
       "created_at": "2026-12-15T12:05:41Z",
       "updated_at": "2026-12-15T12:05:42Z",
       "browser_download_url": "https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5.tar.xz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:0509f080b824e8d7b0013109f46f59a57bc0028f14ed3cbbe993646d8b879850",
-      "download_count": 238,
+      "download_count": 261,
       "created_at": "2026-12-15T12:05:41Z",
       "updated_at": "2026-12-15T12:05:41Z",
       "browser_download_url": "https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5.tar.xz.asc"

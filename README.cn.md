@@ -31,8 +31,8 @@ x install shadow
 
 ## 发布
 
-- **最新版本**: `4.21.0-rc2` (2026-12-15)
-- **最近提交**: 2026-12-23
+- **最新版本**: `4.21.1` (2026-12-24)
+- **最近提交**: 2026-12-24
 - **Release 含资产**: 8 个
 
 ## 流行度
@@ -41,31 +41,31 @@ x install shadow
 
 ## 累计统计
 
-- **发布数**: 70 · **已合并 PR**: 1110 · **开放 PR**: 79 · **已关闭 issue**: 421 · **开放 issue**: 101 · **提交数**: 4967
+- **发布数**: 72 · **已合并 PR**: 1111 · **开放 PR**: 80 · **已关闭 issue**: 422 · **开放 issue**: 100 · **提交数**: 4968
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 10 | 31 | 9 | 9 | 5 | 85 |
-| last60d | 2026-10-25 | 11 | 47 | 16 | 10 | 5 | 115 |
-| 90d | 2026-09-25 | 11 | 59 | 18 | 13 | 5 | 156 |
-| last180d | 2026-06-27 | 16 | 116 | 31 | 25 | 16 | 324 |
-| 360d | 2025-12-29 | 23 | 226 | 48 | 61 | 32 | 552 |
-| last720d | 2025-01-03 | 30 | 405 | 72 | 105 | 46 | 1226 |
+| 30d | 2026-11-25 | 12 | 32 | 10 | 8 | 5 | 86 |
+| last60d | 2026-10-26 | 13 | 48 | 17 | 10 | 5 | 116 |
+| 90d | 2026-09-26 | 13 | 60 | 19 | 13 | 5 | 157 |
+| last180d | 2026-06-28 | 18 | 117 | 32 | 25 | 16 | 325 |
+| 360d | 2025-12-30 | 25 | 223 | 48 | 61 | 30 | 553 |
+| last720d | 2025-01-04 | 32 | 405 | 73 | 106 | 45 | 1227 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [shadow-4.20.5.tar.gz](https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5.tar.gz) | 7.3 MiB | `native/unknown` |
-| [shadow-4.20.5.tar.gz.asc](https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5.tar.gz.asc) | 833 B | `other` |
-| [shadow-4.20.5.tar.xz](https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5.tar.xz) | 2.3 MiB | `other` |
-| [shadow-4.20.5.tar.xz.asc](https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5.tar.xz.asc) | 833 B | `other` |
-| [shadow-4.20.5_src.tar](https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5_src.tar) | 32.4 MiB | `other` |
-| [shadow-4.20.5_src.tar.asc](https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5_src.tar.asc) | 833 B | `other` |
-| [shadow-4.20.5_src.tar.gz](https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5_src.tar.gz) | 3.8 MiB | `native/unknown` |
-| [shadow-4.20.5_src.tar.xz](https://github.com/shadow-maint/shadow/releases/download/4.20.5/shadow-4.20.5_src.tar.xz) | 1.7 MiB | `other` |
+| [shadow-4.21.1.tar.gz](https://github.com/shadow-maint/shadow/releases/download/4.21.1/shadow-4.21.1.tar.gz) | 7.6 MiB | `native/unknown` |
+| [shadow-4.21.1.tar.gz.asc](https://github.com/shadow-maint/shadow/releases/download/4.21.1/shadow-4.21.1.tar.gz.asc) | 833 B | `other` |
+| [shadow-4.21.1.tar.xz](https://github.com/shadow-maint/shadow/releases/download/4.21.1/shadow-4.21.1.tar.xz) | 2.4 MiB | `other` |
+| [shadow-4.21.1.tar.xz.asc](https://github.com/shadow-maint/shadow/releases/download/4.21.1/shadow-4.21.1.tar.xz.asc) | 833 B | `other` |
+| [shadow-4.21.1_src.tar](https://github.com/shadow-maint/shadow/releases/download/4.21.1/shadow-4.21.1_src.tar) | 33.3 MiB | `other` |
+| [shadow-4.21.1_src.tar.asc](https://github.com/shadow-maint/shadow/releases/download/4.21.1/shadow-4.21.1_src.tar.asc) | 833 B | `other` |
+| [shadow-4.21.1_src.tar.gz](https://github.com/shadow-maint/shadow/releases/download/4.21.1/shadow-4.21.1_src.tar.gz) | 4.1 MiB | `native/unknown` |
+| [shadow-4.21.1_src.tar.xz](https://github.com/shadow-maint/shadow/releases/download/4.21.1/shadow-4.21.1_src.tar.xz) | 1.8 MiB | `other` |
 
 ## 改进这些数据
 
@@ -76,4 +76,4 @@ shadow 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T07:19:43Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T07:23:09Z._

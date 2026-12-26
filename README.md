@@ -47,12 +47,12 @@ Total: **56,854** lines of code across **516** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 12 | 32 | 10 | 8 | 5 | 86 |
-| last60d | 2026-10-26 | 13 | 48 | 17 | 10 | 5 | 116 |
-| 90d | 2026-09-26 | 13 | 60 | 19 | 13 | 5 | 157 |
-| last180d | 2026-06-28 | 18 | 117 | 32 | 25 | 16 | 325 |
-| 360d | 2025-12-30 | 25 | 223 | 48 | 61 | 30 | 553 |
-| last720d | 2025-01-04 | 32 | 405 | 73 | 106 | 45 | 1227 |
+| 30d | 2026-11-26 | 12 | 32 | 10 | 8 | 5 | 86 |
+| last60d | 2026-10-27 | 13 | 48 | 17 | 10 | 5 | 116 |
+| 90d | 2026-09-27 | 13 | 60 | 19 | 13 | 5 | 157 |
+| last180d | 2026-06-29 | 18 | 117 | 32 | 25 | 16 | 325 |
+| 360d | 2025-12-31 | 24 | 223 | 47 | 61 | 30 | 553 |
+| last720d | 2025-01-05 | 32 | 405 | 73 | 106 | 45 | 1227 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for shadow lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:23:08Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T07:01:57Z._

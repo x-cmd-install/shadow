@@ -37,22 +37,22 @@ Total: **56,854** lines of code across **516** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 418 · **Forks**: 304 · **Open issues**: 522 · **Contributors**: 213
+- **Stars**: 420 · **Forks**: 305 · **Open issues**: 522 · **Contributors**: 213
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 1111 · **Open PRs**: 80 · **Closed issues**: 422 · **Open issues**: 100 · **Commits**: 4968
+- **Releases**: 72 · **Merged PRs**: 1111 · **Open PRs**: 81 · **Closed issues**: 422 · **Open issues**: 100 · **Commits**: 4968
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 12 | 30 | 9 | 8 | 5 | 62 |
-| last60d | 2026-10-29 | 13 | 47 | 16 | 10 | 5 | 104 |
-| 90d | 2026-09-29 | 13 | 58 | 19 | 12 | 5 | 135 |
-| last180d | 2026-07-01 | 18 | 115 | 32 | 25 | 16 | 316 |
-| 360d | 2026-01-02 | 24 | 222 | 45 | 61 | 30 | 533 |
-| last720d | 2025-01-07 | 32 | 402 | 73 | 106 | 45 | 1227 |
+| 30d | 2026-11-29 | 12 | 30 | 9 | 8 | 5 | 0 |
+| last60d | 2026-10-30 | 13 | 46 | 15 | 9 | 5 | 0 |
+| 90d | 2026-09-30 | 13 | 57 | 20 | 12 | 5 | 0 |
+| last180d | 2026-07-02 | 18 | 115 | 33 | 24 | 16 | 0 |
+| 360d | 2026-01-03 | 24 | 219 | 46 | 59 | 30 | 0 |
+| last720d | 2025-01-08 | 32 | 397 | 74 | 105 | 45 | 1224 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for shadow lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:50:19Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:17:22Z._

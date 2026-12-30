@@ -1,36 +1,26 @@
-- repo: openkylin_1_0
-  subrepo: yangtze-proposed/main
+- repo: apertis_v2027
+  subrepo: v2027dev1/target
   srcname: shadow
   binnames:
     - passwd
-    - login
+    - login.defs
     - uidmap
+    - libsubid5
+    - libsubid-dev
   visiblename: shadow
-  version: 4.8.1
-  origversion: 1:4.8.1-ok3.1
+  version: 4.17.4
+  origversion: 1:4.17.4-2+apertis0
   status: outdated
   maintainers:
-    - packaging@lists.openkylin.top
-    - rbalint@ubuntu.com
+    - pkg-shadow-devel@lists.alioth.debian.org
     - serge@hallyn.com
-  categories:
-    - admin
-- repo: crux_38
-  subrepo: core
-  srcname: shadow
-  visiblename: shadow
-  version: 4.20.4
-  origversion: null
-  status: newest
-  summary: Shadow password file utilities
-  maintainers:
-    - core-ports@crux.nu
+    - zeha@debian.org
 - repo: aerynos
   srcname: shadow
   visiblename: shadow
-  version: 4.20.4
+  version: 4.20.5
   origversion: null
-  status: newest
+  status: outdated
   summary: PAM-using login and passwd utilities
   licenses:
     - BSD-3-Clause
@@ -626,350 +616,332 @@
   visiblename: shadow
   version: 4.20.4
   origversion: 4.20.4-r0
-  status: newest
-  summary: PAM-using login and passwd utilities (usermod, useradd, ...)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: shadow
-  binname: shadow-conv
-  visiblename: shadow-conv
-  version: 4.20.4
-  origversion: 4.20.4-r0
-  status: newest
-  summary: Utilities for converting to and from shadow passwords and groups
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: shadow
-  binname: shadow-dbg
-  visiblename: shadow-dbg
-  version: 4.20.4
-  origversion: 4.20.4-r0
-  status: newest
-  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (debug symbols)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: shadow
-  binname: shadow-dev
-  visiblename: shadow-dev
-  version: 4.20.4
-  origversion: 4.20.4-r0
-  status: newest
-  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (development files)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: shadow
-  binname: shadow-doc
-  visiblename: shadow-doc
-  version: 4.20.4
-  origversion: 4.20.4-r0
-  status: newest
-  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (documentation)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: shadow
-  binname: shadow-libs
-  visiblename: shadow-libs
-  version: 4.20.4
-  origversion: 4.20.4-r0
-  status: newest
-  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (libraries)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: shadow
-  binname: shadow-login
-  visiblename: shadow-login
-  version: 4.20.4
-  origversion: 4.20.4-r0
-  status: newest
-  summary: 'Login utils from shadow package: faillog, lastlog, login, newgrp, nologin, sg, su'
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: shadow
-  binname: shadow-login-doc
-  visiblename: shadow-login-doc
-  version: 4.20.4
-  origversion: 4.20.4-r0
-  status: newest
-  summary: Login utils from shadow package (documentation)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: shadow
-  binname: shadow-subids
-  visiblename: shadow-subids
-  version: 4.20.4
-  origversion: 4.20.4-r0
-  status: newest
-  summary: Utilities for using subordinate UIDs and GIDs
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: shadow
-  binname: shadow
-  visiblename: shadow
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
-  summary: PAM-using login and passwd utilities (usermod, useradd, ...)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: shadow
-  binname: shadow-conv
-  visiblename: shadow-conv
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
-  summary: Utilities for converting to and from shadow passwords and groups
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: shadow
-  binname: shadow-dbg
-  visiblename: shadow-dbg
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
-  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (debug symbols)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: shadow
-  binname: shadow-dev
-  visiblename: shadow-dev
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
-  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (development files)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: shadow
-  binname: shadow-doc
-  visiblename: shadow-doc
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
-  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (documentation)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: shadow
-  binname: shadow-libs
-  visiblename: shadow-libs
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
-  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (libraries)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: shadow
-  binname: shadow-login
-  visiblename: shadow-login
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
-  summary: 'Login utils from shadow package: faillog, lastlog, login, newgrp, nologin, sg, su'
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: shadow
-  binname: shadow-login-doc
-  visiblename: shadow-login-doc
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
-  summary: Login utils from shadow package (documentation)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: shadow
-  binname: shadow-subids
-  visiblename: shadow-subids
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
-  summary: Utilities for using subordinate UIDs and GIDs
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: shadow
-  binname: shadow
-  visiblename: shadow
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
-  summary: PAM-using login and passwd utilities (usermod, useradd, ...)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: shadow
-  binname: shadow-conv
-  visiblename: shadow-conv
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
-  summary: Utilities for converting to and from shadow passwords and groups
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: shadow
-  binname: shadow-dbg
-  visiblename: shadow-dbg
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
-  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (debug symbols)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: shadow
-  binname: shadow-dev
-  visiblename: shadow-dev
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
-  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (development files)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: shadow
-  binname: shadow-doc
-  visiblename: shadow-doc
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
-  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (documentation)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: shadow
-  binname: shadow-libs
-  visiblename: shadow-libs
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
-  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (libraries)
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: shadow
-  binname: shadow-login
-  visiblename: shadow-login
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
-  summary: 'Login utils from shadow package: faillog, lastlog, login, newgrp, nologin, sg, su'
-  maintainers:
-    - aelin@nura.eco
-  licenses:
-    - BSD-3-Clause
-- repo: openkylin_2_0
-  subrepo: nile/main
-  srcname: shadow
-  binnames:
-    - passwd
-    - login
-    - uidmap
-    - libsubid4
-    - libsubid-dev
-  visiblename: shadow
-  version: 4.14.3
-  origversion: 1:4.14.3-ok3.5
   status: outdated
+  summary: PAM-using login and passwd utilities (usermod, useradd, ...)
   maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - serge@hallyn.com
-  categories:
-    - admin
-- repo: alpine_edge
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: shadow
+  binname: shadow-conv
+  visiblename: shadow-conv
+  version: 4.20.4
+  origversion: 4.20.4-r0
+  status: outdated
+  summary: Utilities for converting to and from shadow passwords and groups
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: shadow
+  binname: shadow-dbg
+  visiblename: shadow-dbg
+  version: 4.20.4
+  origversion: 4.20.4-r0
+  status: outdated
+  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (debug symbols)
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: shadow
+  binname: shadow-dev
+  visiblename: shadow-dev
+  version: 4.20.4
+  origversion: 4.20.4-r0
+  status: outdated
+  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (development files)
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: shadow
+  binname: shadow-doc
+  visiblename: shadow-doc
+  version: 4.20.4
+  origversion: 4.20.4-r0
+  status: outdated
+  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (documentation)
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: shadow
+  binname: shadow-libs
+  visiblename: shadow-libs
+  version: 4.20.4
+  origversion: 4.20.4-r0
+  status: outdated
+  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (libraries)
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: shadow
+  binname: shadow-login
+  visiblename: shadow-login
+  version: 4.20.4
+  origversion: 4.20.4-r0
+  status: outdated
+  summary: 'Login utils from shadow package: faillog, lastlog, login, newgrp, nologin, sg, su'
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_24
   subrepo: community
   srcname: shadow
   binname: shadow-login-doc
   visiblename: shadow-login-doc
   version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
+  origversion: 4.20.4-r0
+  status: outdated
+  summary: Login utils from shadow package (documentation)
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: shadow
+  binname: shadow-subids
+  visiblename: shadow-subids
+  version: 4.20.4
+  origversion: 4.20.4-r0
+  status: outdated
+  summary: Utilities for using subordinate UIDs and GIDs
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: shadow
+  binname: shadow
+  visiblename: shadow
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
+  summary: PAM-using login and passwd utilities (usermod, useradd, ...)
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: shadow
+  binname: shadow-conv
+  visiblename: shadow-conv
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
+  summary: Utilities for converting to and from shadow passwords and groups
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: shadow
+  binname: shadow-dbg
+  visiblename: shadow-dbg
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
+  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (debug symbols)
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: shadow
+  binname: shadow-dev
+  visiblename: shadow-dev
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
+  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (development files)
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: shadow
+  binname: shadow-doc
+  visiblename: shadow-doc
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
+  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (documentation)
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: shadow
+  binname: shadow-libs
+  visiblename: shadow-libs
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
+  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (libraries)
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: shadow
+  binname: shadow-login
+  visiblename: shadow-login
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
+  summary: 'Login utils from shadow package: faillog, lastlog, login, newgrp, nologin, sg, su'
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: shadow
+  binname: shadow-login-doc
+  visiblename: shadow-login-doc
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
+  summary: Login utils from shadow package (documentation)
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: shadow
+  binname: shadow-subids
+  visiblename: shadow-subids
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
+  summary: Utilities for using subordinate UIDs and GIDs
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: shadow
+  binname: shadow
+  visiblename: shadow
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
+  summary: PAM-using login and passwd utilities (usermod, useradd, ...)
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: shadow
+  binname: shadow-conv
+  visiblename: shadow-conv
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
+  summary: Utilities for converting to and from shadow passwords and groups
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: shadow
+  binname: shadow-dbg
+  visiblename: shadow-dbg
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
+  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (debug symbols)
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: shadow
+  binname: shadow-dev
+  visiblename: shadow-dev
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
+  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (development files)
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: shadow
+  binname: shadow-doc
+  visiblename: shadow-doc
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
+  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (documentation)
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: shadow
+  binname: shadow-libs
+  visiblename: shadow-libs
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
+  summary: PAM-using login and passwd utilities (usermod, useradd, ...) (libraries)
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: shadow
+  binname: shadow-login
+  visiblename: shadow-login
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
+  summary: 'Login utils from shadow package: faillog, lastlog, login, newgrp, nologin, sg, su'
+  maintainers:
+    - aelin@nura.eco
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: shadow
+  binname: shadow-login-doc
+  visiblename: shadow-login-doc
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
   summary: Login utils from shadow package (documentation)
   maintainers:
     - aelin@nura.eco
@@ -980,9 +952,9 @@
   srcname: shadow
   binname: shadow-subids
   visiblename: shadow-subids
-  version: 4.20.4
-  origversion: 4.20.4-r1
-  status: newest
+  version: 4.20.5
+  origversion: 4.20.5-r0
+  status: outdated
   summary: Utilities for using subordinate UIDs and GIDs
   maintainers:
     - aelin@nura.eco
@@ -1012,12 +984,12 @@
     - shadow-utils
     - shadow-utils-debuginfo
   visiblename: shadow
-  version: 4.17.4
-  origversion: 1:4.17.4-alt4
+  version: 4.17.5
+  origversion: 1:4.17.5-alt2
   status: outdated
   summary: Utilities for managing shadow password files and user/group accounts
   maintainers:
-    - mike@altlinux.org
+    - sem@altlinux.org
   licenses:
     - BSD-3-Clause and GPL-2.0-or-later
   categories:
@@ -1046,8 +1018,8 @@
     - shadow-utils
     - shadow-utils-debuginfo
   visiblename: shadow
-  version: 4.20.2
-  origversion: 1:4.20.2-alt1
+  version: 4.20.5
+  origversion: 1:4.20.5-alt1
   status: outdated
   summary: Utilities for managing shadow password files and user/group accounts
   maintainers:
@@ -1095,7 +1067,7 @@
   visiblename: shadow
   version: 4.17.4
   origversion: 1:4.17.4-2+apertis0
-  status: outdated
+  status: legacy
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
     - serge@hallyn.com
@@ -1110,55 +1082,20 @@
     - libsubid5
     - libsubid-dev
   visiblename: shadow
-  version: 4.17.4
-  origversion: 1:4.17.4-2+deb13u1+apertis0
+  version: 4.17.5
+  origversion: 1:4.17.5-0+deb13u1+apertis0
   status: outdated
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
     - serge@hallyn.com
     - zeha@debian.org
-- repo: apertis_v2027
-  subrepo: v2027dev1/target
-  srcname: shadow
-  binnames:
-    - passwd
-    - login.defs
-    - uidmap
-    - libsubid5
-    - libsubid-dev
-  visiblename: shadow
-  version: 4.17.4
-  origversion: 1:4.17.4-2+apertis0
-  status: outdated
-  maintainers:
-    - pkg-shadow-devel@lists.alioth.debian.org
-    - serge@hallyn.com
-    - zeha@debian.org
-- repo: openkylin_2_0
-  subrepo: nile-proposed/main
-  srcname: shadow
-  binnames:
-    - passwd
-    - login
-    - uidmap
-    - libsubid4
-    - libsubid-dev
-  visiblename: shadow
-  version: 4.14.3
-  origversion: 1:4.14.3-ok3.5
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - serge@hallyn.com
-  categories:
-    - admin
 - repo: arch
   subrepo: core
   srcname: shadow
   binname: shadow
   visiblename: shadow
-  version: 4.20.4.arch1
-  origversion: 4.20.4.arch1-1
+  version: 4.20.5.arch1
+  origversion: 4.20.5.arch1-1
   status: outdated
   summary: Password and account management tool suite with support for shadow files and PAM
   licenses:
@@ -1181,8 +1118,8 @@
   srcname: shadow
   binname: shadow
   visiblename: shadow
-  version: 4.20.4.artix1
-  origversion: 4.20.4.artix1-1
+  version: 4.20.5.artix1
+  origversion: 4.20.5.artix1-1
   status: outdated
   summary: Password and account management tool suite with support for shadow files and PAM
   licenses:
@@ -1252,6 +1189,16 @@
   summary: Shadow password file utilities
   licenses:
     - BSD and GPL-2
+- repo: crux_38
+  subrepo: core
+  srcname: shadow
+  visiblename: shadow
+  version: 4.21.1
+  origversion: null
+  status: newest
+  summary: Shadow password file utilities
+  maintainers:
+    - core-ports@crux.nu
 - repo: debian_11
   subrepo: bullseye/main
   srcname: shadow
@@ -1286,6 +1233,25 @@
     - serge@hallyn.com
   categories:
     - admin
+- repo: debian_12
+  subrepo: bookworm-security/main
+  srcname: shadow
+  binnames:
+    - passwd
+    - login
+    - uidmap
+    - libsubid4
+    - libsubid-dev
+  visiblename: shadow
+  version: 4.13.1
+  origversion: 1:4.13.1+dfsg1-0+deb12u1
+  status: outdated
+  maintainers:
+    - pkg-shadow-devel@lists.alioth.debian.org
+    - serge@hallyn.com
+    - zeha@debian.org
+  categories:
+    - admin
 - repo: debian_13
   subrepo: trixie/main
   srcname: shadow
@@ -1298,7 +1264,7 @@
   visiblename: shadow
   version: 4.17.4
   origversion: 1:4.17.4-2
-  status: outdated
+  status: legacy
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
     - serge@hallyn.com
@@ -1315,8 +1281,8 @@
     - libsubid5
     - libsubid-dev
   visiblename: shadow
-  version: 4.17.4
-  origversion: 1:4.17.4-2+deb13u1
+  version: 4.17.5
+  origversion: 1:4.17.5-0+deb13u1
   status: outdated
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
@@ -1334,9 +1300,9 @@
     - libsubid6
     - libsubid-dev
   visiblename: shadow
-  version: 4.20.4
-  origversion: 1:4.20.4-1
-  status: newest
+  version: 4.20.5
+  origversion: 1:4.20.5-1
+  status: outdated
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
     - serge@hallyn.com
@@ -1353,8 +1319,27 @@
     - libsubid6
     - libsubid-dev
   visiblename: shadow
-  version: 4.20.4
-  origversion: 1:4.20.4-1
+  version: 4.20.5
+  origversion: 1:4.20.5-1
+  status: outdated
+  maintainers:
+    - pkg-shadow-devel@lists.alioth.debian.org
+    - serge@hallyn.com
+    - zeha@debian.org
+  categories:
+    - admin
+- repo: debian_experimental
+  subrepo: experimental/main
+  srcname: shadow
+  binnames:
+    - passwd
+    - login.defs
+    - uidmap
+    - libsubid7
+    - libsubid-dev
+  visiblename: shadow
+  version: 4.21.1
+  origversion: 1:4.21.1-1
   status: newest
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
@@ -1392,7 +1377,7 @@
     - libsubid-dev
   visiblename: shadow
   version: 4.16.0
-  origversion: 1:4.16.0-7deepin1
+  origversion: 1:4.16.0-7deepin5
   status: outdated
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
@@ -1425,9 +1410,9 @@
     - libsubid6
     - libsubid-dev
   visiblename: shadow
-  version: 4.20.4
-  origversion: 1:4.20.4-1
-  status: newest
+  version: 4.20.5
+  origversion: 1:4.20.5-1
+  status: outdated
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
     - serge@hallyn.com
@@ -1445,7 +1430,19 @@
   subrepo: arbor
   srcname: sys-apps/shadow
   visiblename: sys-apps/shadow
-  version: 4.20.4
+  version: 4.13.1
+  origversion: null
+  status: legacy
+  summary: User and group management related utilities
+  maintainers:
+    - fallback-mnt-exherbo@repology
+  categories:
+    - sys-apps
+- repo: exherbo
+  subrepo: arbor
+  srcname: sys-apps/shadow
+  visiblename: sys-apps/shadow
+  version: 4.21.1
   origversion: null
   status: newest
   summary: User and group management related utilities
@@ -1458,7 +1455,7 @@
   visiblename: sys-apps/shadow
   version: 4.20.4
   origversion: null
-  status: newest
+  status: legacy
   summary: Utilities to deal with user accounts
   maintainers:
     - base-system@gentoo.org
@@ -1509,12 +1506,20 @@
     - GPL-2
   categories:
     - sys-apps
-- repo: glaucus
-  srcname: shadow
-  visiblename: shadow
-  version: 4.19.0
+- repo: gentoo
+  srcname: sys-apps/shadow
+  visiblename: sys-apps/shadow
+  version: 4.20.5
   origversion: null
   status: outdated
+  summary: Utilities to deal with user accounts
+  maintainers:
+    - base-system@gentoo.org
+  licenses:
+    - BSD
+    - GPL-2
+  categories:
+    - sys-apps
 - repo: gnuguix
   srcname: shadow
   binname: shadow
@@ -1542,9 +1547,9 @@
     - libsubid6
     - libsubid-dev
   visiblename: shadow
-  version: 4.20.4
-  origversion: 1:4.20.4-1
-  status: newest
+  version: 4.20.5
+  origversion: 1:4.20.5-1
+  status: outdated
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
     - serge@hallyn.com
@@ -1556,8 +1561,21 @@
   srcname: shadow
   binname: shadow
   visiblename: shadow
-  version: 4.20.4
-  origversion: 4.20.4-1
+  version: 4.20.5
+  origversion: 4.20.5-1
+  status: outdated
+  summary: Password and account management tool suite with support for shadow files and PAM
+  maintainers:
+    - demm@kaosx.us
+  licenses:
+    - BSD
+- repo: kaos_build
+  subrepo: build
+  srcname: shadow
+  binname: shadow
+  visiblename: shadow
+  version: 4.21.1
+  origversion: 4.21.1-1
   status: newest
   summary: Password and account management tool suite with support for shadow files and PAM
   maintainers:
@@ -1597,7 +1615,7 @@
 - repo: liguros_develop
   srcname: sys-apps/shadow
   visiblename: sys-apps/shadow
-  version: 4.20.4
+  version: 4.21.1
   origversion: null
   status: newest
   summary: Utilities to deal with user accounts
@@ -1612,7 +1630,7 @@
 - repo: liguros_develop
   srcname: sys-apps/shadow
   visiblename: sys-apps/shadow
-  version: 4.20.3
+  version: 4.20.5
   origversion: null
   status: legacy
   summary: Utilities to deal with user accounts
@@ -1629,8 +1647,8 @@
   srcname: shadow
   binname: shadow
   visiblename: shadow
-  version: 4.20.0.arch1
-  origversion: 4.20.0.arch1-1
+  version: 4.20.4.arch1
+  origversion: 4.20.4.arch1-1
   status: outdated
   summary: Password and account management tool suite with support for shadow files and PAM
   licenses:
@@ -1641,8 +1659,8 @@
   srcname: shadow
   binname: shadow
   visiblename: shadow
-  version: 4.20.4.arch1
-  origversion: 4.20.4.arch1-1
+  version: 4.20.5.arch1
+  origversion: 4.20.5.arch1-1
   status: outdated
   summary: Password and account management tool suite with support for shadow files and PAM
   licenses:
@@ -1653,8 +1671,8 @@
   srcname: shadow
   binname: shadow
   visiblename: shadow
-  version: 4.20.4.arch1
-  origversion: 4.20.4.arch1-1
+  version: 4.20.5.arch1
+  origversion: 4.20.5.arch1-1
   status: outdated
   summary: Password and account management tool suite with support for shadow files and PAM
   licenses:
@@ -1748,72 +1766,66 @@
     - fallback-mnt-nix@repology
   licenses:
     - BSD-3-Clause
-- repo: nix_stable_26_05
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
   srcname: shadow
   visiblename: shadow
-  version: 4.19.4
-  origversion: null
+  version: 4.8.1
+  origversion: 4.8.1-150400.10.6.1
   status: outdated
-  summary: Suite containing authentication-related tools such as passwd and su
-  maintainers:
-    - nix@mdaniels.me
-    - balsoft75@gmail.com
-    - andreas@rammhold.de
-    - pyrox@pyrox.dev
+  summary: Utilities to Manage User and Group Accounts
   licenses:
-    - BSD-3-Clause
-- repo: nix_stable_26_05
-  srcname: su
-  visiblename: shadow
-  version: 4.19.4
-  origversion: null
-  status: outdated
-  summary: Suite containing authentication-related tools such as passwd and su
-  maintainers:
-    - nix@mdaniels.me
-    - balsoft75@gmail.com
-    - andreas@rammhold.de
-    - pyrox@pyrox.dev
-  licenses:
-    - BSD-3-Clause
-- repo: nix_stable_26_11
-  srcname: shadow
-  visiblename: shadow
-  version: 4.20.4
-  origversion: null
-  status: newest
-  summary: Suite containing authentication-related tools such as passwd and su
-  maintainers:
-    - nix@mdaniels.me
-    - balsoft75@gmail.com
-    - andreas@rammhold.de
-    - pyrox@pyrox.dev
-  licenses:
-    - BSD-3-Clause
-- repo: openkylin_3_0
-  subrepo: huanghe/main
-  srcname: shadow
-  binnames:
-    - passwd
-    - login
-    - uidmap
-    - libsubid4
-    - libsubid-dev
-  visiblename: shadow
-  version: 4.14.3
-  origversion: 1:4.14.3-ok3.5
-  status: legacy
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - serge@hallyn.com
+    - BSD-3-Clause AND GPL-2.0-or-later
   categories:
-    - admin
+    - System/Base
+- repo: nix_stable_26_05
+  srcname: shadow
+  visiblename: shadow
+  version: 4.19.4
+  origversion: null
+  status: outdated
+  summary: Suite containing authentication-related tools such as passwd and su
+  maintainers:
+    - nix@mdaniels.me
+    - balsoft75@gmail.com
+    - andreas@rammhold.de
+    - pyrox@pyrox.dev
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_26_05
+  srcname: su
+  visiblename: shadow
+  version: 4.19.4
+  origversion: null
+  status: outdated
+  summary: Suite containing authentication-related tools such as passwd and su
+  maintainers:
+    - nix@mdaniels.me
+    - balsoft75@gmail.com
+    - andreas@rammhold.de
+    - pyrox@pyrox.dev
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_26_11
+  srcname: shadow
+  visiblename: shadow
+  version: 4.20.4
+  origversion: null
+  status: outdated
+  summary: Suite containing authentication-related tools such as passwd and su
+  maintainers:
+    - nix@mdaniels.me
+    - balsoft75@gmail.com
+    - andreas@rammhold.de
+    - pyrox@pyrox.dev
+  licenses:
+    - BSD-3-Clause
 - repo: nix_stable_26_11
   srcname: su
   visiblename: shadow
   version: 4.20.4
   origversion: null
-  status: newest
+  status: outdated
   summary: Suite containing authentication-related tools such as passwd and su
   maintainers:
     - nix@mdaniels.me
@@ -1825,7 +1837,7 @@
 - repo: nix_unstable
   srcname: shadow
   visiblename: shadow
-  version: 4.20.3
+  version: 4.20.4
   origversion: null
   status: outdated
   summary: Suite containing authentication-related tools such as passwd and su
@@ -1839,7 +1851,7 @@
 - repo: nix_unstable
   srcname: su
   visiblename: shadow
-  version: 4.20.3
+  version: 4.20.4
   origversion: null
   status: outdated
   summary: Suite containing authentication-related tools such as passwd and su
@@ -1923,6 +1935,18 @@
     - BSD and GPLv2+
   categories:
     - Unspecified
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: shadow
+  visiblename: shadow
+  version: 4.8.1
+  origversion: 4.8.1-150400.10.12.1
+  status: outdated
+  summary: Utilities to Manage User and Group Accounts
+  licenses:
+    - BSD-3-Clause AND GPL-2.0-or-later
+  categories:
+    - System/Base
 - repo: openeuler_24_03_lts_sp1
   srcname: shadow
   binnames:
@@ -1991,6 +2015,77 @@
     - serge@hallyn.com
   categories:
     - admin
+- repo: openkylin_1_0
+  subrepo: yangtze-proposed/main
+  srcname: shadow
+  binnames:
+    - passwd
+    - login
+    - uidmap
+  visiblename: shadow
+  version: 4.8.1
+  origversion: 1:4.8.1-ok3.1
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+    - rbalint@ubuntu.com
+    - serge@hallyn.com
+  categories:
+    - admin
+- repo: openkylin_2_0
+  subrepo: nile/main
+  srcname: shadow
+  binnames:
+    - passwd
+    - login
+    - uidmap
+    - libsubid4
+    - libsubid-dev
+  visiblename: shadow
+  version: 4.14.3
+  origversion: 1:4.14.3-ok3.5
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - serge@hallyn.com
+  categories:
+    - admin
+- repo: openkylin_2_0
+  subrepo: nile-proposed/main
+  srcname: shadow
+  binnames:
+    - passwd
+    - login
+    - uidmap
+    - libsubid4
+    - libsubid-dev
+  visiblename: shadow
+  version: 4.14.3
+  origversion: 1:4.14.3-ok3.5
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - serge@hallyn.com
+  categories:
+    - admin
+- repo: openkylin_3_0
+  subrepo: huanghe/main
+  srcname: shadow
+  binnames:
+    - passwd
+    - login
+    - uidmap
+    - libsubid4
+    - libsubid-dev
+  visiblename: shadow
+  version: 4.14.3
+  origversion: 1:4.14.3-ok3.5
+  status: legacy
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - serge@hallyn.com
+  categories:
+    - admin
 - repo: openkylin_3_0
   subrepo: huanghe-proposed/main
   srcname: shadow
@@ -2019,8 +2114,8 @@
     - libsubid
     - libsubid-devel
   visiblename: shadow
-  version: 4.20.4
-  origversion: 4.20.4-2mamba
+  version: 4.21.1
+  origversion: 4.21.1-1mamba
   status: newest
   summary: Utilities for managing shadow password files and user/group accounts
   maintainers:
@@ -2073,38 +2168,14 @@
     - lib64subid
     - lib64subid-devel
   visiblename: shadow
-  version: 4.20.4
-  origversion: 4.20.4-1
+  version: 4.21.1
+  origversion: 4.21.1-1
   status: newest
   summary: Utilities for managing shadow password files and user/group accounts
   maintainers:
     - bero@lindev.ch
   licenses:
     - BSD
-  categories:
-    - System/Base
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: shadow
-  visiblename: shadow
-  version: 4.8.1
-  origversion: 4.8.1-150400.10.6.1
-  status: outdated
-  summary: Utilities to Manage User and Group Accounts
-  licenses:
-    - BSD-3-Clause AND GPL-2.0-or-later
-  categories:
-    - System/Base
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: shadow
-  visiblename: shadow
-  version: 4.8.1
-  origversion: 4.8.1-150400.10.12.1
-  status: outdated
-  summary: Utilities to Manage User and Group Accounts
-  licenses:
-    - BSD-3-Clause AND GPL-2.0-or-later
   categories:
     - System/Base
 - repo: opensuse_leap_15_5
@@ -2168,6 +2239,18 @@
   categories:
     - System/Base
 - repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: shadow
+  visiblename: shadow
+  version: 4.8.1
+  origversion: 4.8.1-150600.15.45
+  status: legacy
+  summary: Utilities to Manage User and Group Accounts
+  licenses:
+    - BSD-3-Clause AND GPL-2.0-or-later
+  categories:
+    - System/Base
+- repo: opensuse_leap_15_6
   subrepo: updates/sle
   srcname: shadow
   visiblename: shadow
@@ -2215,18 +2298,6 @@
     - BSD-3-Clause AND GPL-2.0-or-later
   categories:
     - System/Base
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: shadow
-  visiblename: shadow
-  version: 4.8.1
-  origversion: 4.8.1-150600.15.45
-  status: legacy
-  summary: Utilities to Manage User and Group Accounts
-  licenses:
-    - BSD-3-Clause AND GPL-2.0-or-later
-  categories:
-    - System/Base
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: shadow
@@ -2239,14 +2310,14 @@
     - libsubid-devel
     - shadow-pw-mgmt
   visiblename: shadow
-  version: 4.20.4
-  origversion: 4.20.4-2.1
-  status: newest
+  version: 4.20.5
+  origversion: 4.20.5-1.1
+  status: outdated
   summary: Utilities to Manage User and Group Accounts
   licenses:
     - BSD-3-Clause AND GPL-2.0-or-later
   categories:
-    - System/Base
+    - Unspecified
 - repo: openwrt_23_05_x86_64
   subrepo: packages
   srcname: feeds/packages/utils/shadow
@@ -3111,23 +3182,6 @@
     - fallback-mnt-openwrt@repology
   categories:
     - utils
-- repo: pardus_21
-  subrepo: updates/main
-  srcname: shadow
-  binnames:
-    - passwd
-    - login
-    - uidmap
-  visiblename: shadow
-  version: 4.8.1
-  origversion: 1:4.8.1-1+deb11u1
-  status: outdated
-  maintainers:
-    - pkg-shadow-devel@lists.alioth.debian.org
-    - rbalint@ubuntu.com
-    - serge@hallyn.com
-  categories:
-    - admin
 - repo: pardus_21
   subrepo: main
   srcname: shadow
@@ -3145,25 +3199,40 @@
     - serge@hallyn.com
   categories:
     - admin
-- repo: parrot
-  subrepo: parrot-updates/main
+- repo: pardus_21
+  subrepo: updates/main
   srcname: shadow
   binnames:
     - passwd
-    - login.defs
+    - login
     - uidmap
-    - libsubid5
+  visiblename: shadow
+  version: 4.8.1
+  origversion: 1:4.8.1-1+deb11u1
+  status: outdated
+  maintainers:
+    - pkg-shadow-devel@lists.alioth.debian.org
+    - rbalint@ubuntu.com
+    - serge@hallyn.com
+  categories:
+    - admin
+- repo: pardus_23
+  subrepo: main
+  srcname: shadow
+  binnames:
+    - passwd
+    - login
+    - uidmap
+    - libsubid4
     - libsubid-dev
   visiblename: shadow
-  version: 4.17.4
-  origversion: 1:4.17.4-2+deb13u1
+  version: 4.13.1
+  origversion: 1:4.13.1+dfsg1-0+deb12u1pardus1
   status: outdated
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
     - serge@hallyn.com
     - zeha@debian.org
-  categories:
-    - admin
 - repo: parrot
   subrepo: parrot/main
   srcname: shadow
@@ -3174,8 +3243,27 @@
     - libsubid5
     - libsubid-dev
   visiblename: shadow
-  version: 4.17.4
-  origversion: 1:4.17.4-2+deb13u1
+  version: 4.17.5
+  origversion: 1:4.17.5-0+deb13u1
+  status: outdated
+  maintainers:
+    - pkg-shadow-devel@lists.alioth.debian.org
+    - serge@hallyn.com
+    - zeha@debian.org
+  categories:
+    - admin
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: shadow
+  binnames:
+    - passwd
+    - login.defs
+    - uidmap
+    - libsubid5
+    - libsubid-dev
+  visiblename: shadow
+  version: 4.17.5
+  origversion: 1:4.17.5-0+deb13u1
   status: outdated
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
@@ -3187,9 +3275,9 @@
   subrepo: core
   srcname: system/base/shadow
   visiblename: shadow
-  version: 4.20.4
+  version: 4.20.5
   origversion: null
-  status: newest
+  status: outdated
   summary: Utilities to deal with user accounts
   maintainers:
     - admins@pisilinux.org
@@ -3200,8 +3288,8 @@
 - repo: pld
   srcname: shadow
   visiblename: shadow
-  version: 4.20.3
-  origversion: 4.20.3-1
+  version: 4.20.5
+  origversion: 4.20.5-1
   status: outdated
 - repo: ptxdist
   srcname: shadow
@@ -3247,6 +3335,25 @@
     - zeha@debian.org
   categories:
     - libdevel
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: shadow
+  binnames:
+    - passwd
+    - login
+    - uidmap
+    - libsubid4
+    - libsubid-dev
+  visiblename: shadow
+  version: 4.13.1
+  origversion: 1:4.13.1+dfsg1-0+deb12u1
+  status: outdated
+  maintainers:
+    - pkg-shadow-devel@lists.alioth.debian.org
+    - serge@hallyn.com
+    - zeha@debian.org
+  categories:
+    - admin
 - repo: raspbian_stable
   subrepo: main
   srcname: shadow
@@ -3257,8 +3364,8 @@
     - libsubid5
     - libsubid-dev
   visiblename: shadow
-  version: 4.17.4
-  origversion: 1:4.17.4-2+deb13u1
+  version: 4.17.5
+  origversion: 1:4.17.5-0+deb13u1
   status: outdated
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
@@ -3278,7 +3385,7 @@
   visiblename: shadow
   version: 4.20.4
   origversion: 1:4.20.4-1
-  status: newest
+  status: outdated
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
     - serge@hallyn.com
@@ -3289,7 +3396,7 @@
   srcname: shadow
   binname: shadow
   visiblename: shadow
-  version: 4.20.4
+  version: 4.21.1
   origversion: null
   status: newest
   summary: Password and admin tools for Linux
@@ -3300,9 +3407,9 @@
 - repo: side
   srcname: system/base/shadow
   visiblename: shadow
-  version: 4.20.4
+  version: 4.20.5
   origversion: null
-  status: newest
+  status: outdated
   summary: Utilities to deal with user accounts.
   maintainers:
     - uglyside@yandex.ru
@@ -3314,6 +3421,15 @@
   visiblename: shadow
   version: 4.8.1
   origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware_15_0
+  subrepo: patches
+  binname: shadow
+  visiblename: shadow
+  version: 4.13.1
+  origversion: null
   status: outdated
   maintainers:
     - volkerdi@slackware.com
@@ -3321,7 +3437,7 @@
   subrepo: slackware
   binname: shadow
   visiblename: shadow
-  version: 4.20.4
+  version: 4.21.1
   origversion: null
   status: newest
   maintainers:
@@ -3332,6 +3448,15 @@
   visiblename: shadow
   version: 4.8.1
   origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_15_0
+  subrepo: patches
+  binname: shadow
+  visiblename: shadow
+  version: 4.13.1
+  origversion: null
   status: outdated
   maintainers:
     - volkerdi@slackware.com
@@ -3339,7 +3464,7 @@
   subrepo: slackware64
   binname: shadow
   visiblename: shadow
-  version: 4.20.4
+  version: 4.21.1
   origversion: null
   status: newest
   maintainers:
@@ -3350,6 +3475,15 @@
   visiblename: shadow
   version: 4.8.1
   origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackwarearm_15_0
+  subrepo: patches
+  binname: shadow
+  visiblename: shadow
+  version: 4.13.1
+  origversion: null
   status: outdated
   maintainers:
     - volkerdi@slackware.com
@@ -3357,10 +3491,10 @@
   srcname: shadow
   binname: shadow
   visiblename: shadow
-  version: 4.20.4
+  version: 4.20.5
   origversion: null
-  status: newest
-  summary: login and password tools
+  status: outdated
+  summary: PAM-using login and passwd utilities
   maintainers:
     - maddock.evan@vivaldi.net
   licenses:
@@ -3371,9 +3505,9 @@
   srcname: shadow
   binname: shadow-dbginfo
   visiblename: shadow-dbginfo
-  version: 4.20.4
+  version: 4.20.5
   origversion: null
-  status: newest
+  status: outdated
   summary: Debug symbols for shadow
   maintainers:
     - maddock.evan@vivaldi.net
@@ -3385,9 +3519,9 @@
   srcname: shadow
   binname: shadow-devel
   visiblename: shadow-devel
-  version: 4.20.4
+  version: 4.20.5
   origversion: null
-  status: newest
+  status: outdated
   summary: Development files for shadow
   maintainers:
     - maddock.evan@vivaldi.net
@@ -3409,9 +3543,9 @@
   srcname: bin/shadow
   binname: bin/shadow
   visiblename: bin/shadow
-  version: 4.20.4
+  version: 4.20.5
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -3420,9 +3554,9 @@
   srcname: bin/shadow
   binname: bin/shadow
   visiblename: bin/shadow
-  version: 4.20.4
+  version: 4.20.5
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -3431,8 +3565,8 @@
   subrepo: main
   srcname: shadow
   visiblename: shadow
-  version: 4.20.4
-  origversion: 4.20.4-1
+  version: 4.21.1
+  origversion: 4.21.1-1
   status: newest
   summary: Programs for handling passwords in a secure way
   maintainers:
@@ -3440,9 +3574,9 @@
 - repo: t2
   srcname: shadow
   visiblename: shadow
-  version: 4.20.4
+  version: 4.20.5
   origversion: null
-  status: newest
+  status: outdated
   summary: Utils for managing users and (shadow) passwords
   maintainers:
     - rene@exactco.de
@@ -3485,23 +3619,6 @@
   categories:
     - admin
 - repo: ubuntu_22_04
-  subrepo: jammy-updates/main
-  srcname: shadow
-  binnames:
-    - passwd
-    - login
-    - uidmap
-  visiblename: shadow
-  version: 4.8.1
-  origversion: 1:4.8.1-2ubuntu2.3
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - balint@balintreczey.hu
-    - serge@hallyn.com
-  categories:
-    - admin
-- repo: ubuntu_22_04
   subrepo: jammy/main
   srcname: shadow
   binnames:
@@ -3511,6 +3628,23 @@
   visiblename: shadow
   version: 4.8.1
   origversion: 1:4.8.1-2ubuntu2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - balint@balintreczey.hu
+    - serge@hallyn.com
+  categories:
+    - admin
+- repo: ubuntu_22_04
+  subrepo: jammy-updates/main
+  srcname: shadow
+  binnames:
+    - passwd
+    - login
+    - uidmap
+  visiblename: shadow
+  version: 4.8.1
+  origversion: 1:4.8.1-2ubuntu2.3
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -3557,6 +3691,25 @@
   categories:
     - admin
 - repo: ubuntu_26_04
+  subrepo: resolute-updates/main
+  srcname: shadow
+  binnames:
+    - passwd
+    - login.defs
+    - uidmap
+    - libsubid5
+    - libsubid-dev
+  visiblename: shadow
+  version: 4.17.4
+  origversion: 1:4.17.4-2ubuntu3.2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - serge@hallyn.com
+    - zeha@debian.org
+  categories:
+    - admin
+- repo: ubuntu_26_04
   subrepo: resolute/main
   srcname: shadow
   binnames:
@@ -3568,44 +3721,6 @@
   visiblename: shadow
   version: 4.17.4
   origversion: 1:4.17.4-2ubuntu3
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - serge@hallyn.com
-    - zeha@debian.org
-  categories:
-    - admin
-- repo: ubuntu_26_04
-  subrepo: resolute-updates/main
-  srcname: shadow
-  binnames:
-    - passwd
-    - login.defs
-    - uidmap
-    - libsubid5
-    - libsubid-dev
-  visiblename: shadow
-  version: 4.17.4
-  origversion: 1:4.17.4-2ubuntu3.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - serge@hallyn.com
-    - zeha@debian.org
-  categories:
-    - admin
-- repo: ubuntu_26_10
-  subrepo: stonking-updates/main
-  srcname: shadow
-  binnames:
-    - passwd
-    - login.defs
-    - uidmap
-    - libsubid5
-    - libsubid-dev
-  visiblename: shadow
-  version: 4.19.3
-  origversion: 1:4.19.3-2ubuntu2.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -3625,6 +3740,25 @@
   visiblename: shadow
   version: 4.19.3
   origversion: 1:4.19.3-2ubuntu2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - serge@hallyn.com
+    - zeha@debian.org
+  categories:
+    - admin
+- repo: ubuntu_26_10
+  subrepo: stonking-updates/main
+  srcname: shadow
+  binnames:
+    - passwd
+    - login.defs
+    - uidmap
+    - libsubid5
+    - libsubid-dev
+  visiblename: shadow
+  version: 4.19.3
+  origversion: 1:4.19.3-2ubuntu2.2
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -3654,10 +3788,36 @@
 - repo: void_x86_64
   subrepo: x86_64
   srcname: shadow
+  binname: libsubid
+  visiblename: libsubid
+  version: 4.20.5
+  origversion: 4.20.5_1
+  status: outdated
+  summary: Shadow password file utilities - subordinate ID library
+  maintainers:
+    - gottox@voidlinux.org
+  licenses:
+    - BSD-3-Clause
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: shadow
+  binname: libsubid-devel
+  visiblename: libsubid-devel
+  version: 4.20.5
+  origversion: 4.20.5_1
+  status: outdated
+  summary: Shadow password file utilities - subordinate ID library development files
+  maintainers:
+    - gottox@voidlinux.org
+  licenses:
+    - BSD-3-Clause
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: shadow
   binname: shadow
   visiblename: shadow
-  version: 4.8.1
-  origversion: 4.8.1_3
+  version: 4.20.5
+  origversion: 4.20.5_1
   status: outdated
   summary: Shadow password file utilities
   maintainers:
@@ -3668,8 +3828,8 @@
   subrepo: core
   srcname: shadow
   visiblename: shadow
-  version: 4.20.4
-  origversion: 4.20.4-1
+  version: 4.21.1
+  origversion: 4.21.1-1
   status: newest
   summary: Password and account management tool suite with support for shadow files and PAM
   maintainers:
@@ -3942,26 +4102,13 @@
   visiblename: shadow
   version: "4.13"
   origversion: 1:4.13+dfsg1-1+deb12u2
-  status: outdated
+  status: legacy
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
     - serge@hallyn.com
     - zeha@debian.org
   categories:
     - admin
-  vulnerable: true
-- repo: exherbo
-  subrepo: arbor
-  srcname: sys-apps/shadow
-  visiblename: sys-apps/shadow
-  version: "4.13"
-  origversion: null
-  status: legacy
-  summary: User and group management related utilities
-  maintainers:
-    - fallback-mnt-exherbo@repology
-  categories:
-    - sys-apps
   vulnerable: true
 - repo: pardus_23
   subrepo: main
@@ -3975,7 +4122,7 @@
   visiblename: shadow
   version: "4.13"
   origversion: 1:4.13+dfsg1-1+deb12u2pardus1
-  status: outdated
+  status: legacy
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
     - serge@hallyn.com
@@ -3993,7 +4140,7 @@
   visiblename: shadow
   version: "4.13"
   origversion: 1:4.13+dfsg1-1+deb12u1pardus1
-  status: outdated
+  status: legacy
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
     - serge@hallyn.com
@@ -4011,29 +4158,27 @@
   visiblename: shadow
   version: "4.13"
   origversion: 1:4.13+dfsg1-1+b1pardus1
-  status: outdated
+  status: legacy
   maintainers:
     - pkg-shadow-devel@lists.alioth.debian.org
     - balint@balintreczey.hu
     - serge@hallyn.com
   vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
+- repo: ubuntu_14_04
+  subrepo: trusty-updates/main
   srcname: shadow
   binnames:
     - passwd
     - login
     - uidmap
-    - libsubid4
-    - libsubid-dev
   visiblename: shadow
-  version: "4.13"
-  origversion: 1:4.13+dfsg1-1+deb12u2
+  version: 4.1.5.1
+  origversion: 1:4.1.5.1-1ubuntu9.5
   status: outdated
   maintainers:
-    - pkg-shadow-devel@lists.alioth.debian.org
-    - serge@hallyn.com
-    - zeha@debian.org
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - bubulle@debian.org
+    - nicolas.francois@centraliens.net
   categories:
     - admin
   vulnerable: true
@@ -4047,24 +4192,6 @@
   visiblename: shadow
   version: 4.1.5.1
   origversion: 1:4.1.5.1-1ubuntu9
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - bubulle@debian.org
-    - nicolas.francois@centraliens.net
-  categories:
-    - admin
-  vulnerable: true
-- repo: ubuntu_14_04
-  subrepo: trusty-updates/main
-  srcname: shadow
-  binnames:
-    - passwd
-    - login
-    - uidmap
-  visiblename: shadow
-  version: 4.1.5.1
-  origversion: 1:4.1.5.1-1ubuntu9.5
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -4110,25 +4237,6 @@
     - admin
   vulnerable: true
 - repo: ubuntu_18_04
-  subrepo: bionic-updates/main
-  srcname: shadow
-  binnames:
-    - passwd
-    - login
-    - uidmap
-  visiblename: shadow
-  version: "4.5"
-  origversion: 1:4.5-1ubuntu2.5
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - bubulle@debian.org
-    - rbalint@ubuntu.com
-    - serge@hallyn.com
-  categories:
-    - admin
-  vulnerable: true
-- repo: ubuntu_18_04
   subrepo: bionic/main
   srcname: shadow
   binnames:
@@ -4147,21 +4255,21 @@
   categories:
     - admin
   vulnerable: true
-- repo: ubuntu_24_04
-  subrepo: noble-updates/main
+- repo: ubuntu_18_04
+  subrepo: bionic-updates/main
   srcname: shadow
   binnames:
     - passwd
     - login
     - uidmap
-    - libsubid4
-    - libsubid-dev
   visiblename: shadow
-  version: "4.13"
-  origversion: 1:4.13+dfsg1-4ubuntu3.2
+  version: "4.5"
+  origversion: 1:4.5-1ubuntu2.5
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - bubulle@debian.org
+    - rbalint@ubuntu.com
     - serge@hallyn.com
   categories:
     - admin
@@ -4178,6 +4286,25 @@
   visiblename: shadow
   version: "4.13"
   origversion: 1:4.13+dfsg1-4ubuntu3
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - serge@hallyn.com
+  categories:
+    - admin
+  vulnerable: true
+- repo: ubuntu_24_04
+  subrepo: noble-updates/main
+  srcname: shadow
+  binnames:
+    - passwd
+    - login
+    - uidmap
+    - libsubid4
+    - libsubid-dev
+  visiblename: shadow
+  version: "4.13"
+  origversion: 1:4.13+dfsg1-4ubuntu3.4
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
